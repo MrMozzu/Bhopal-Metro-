@@ -1,0 +1,424 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "verified_on": "2026-11-29",
+    "note": "No official (MPMRCL/Gazette) coordinates were found. All coordinates are PROVISIONAL from OSM (ODbL). Points only; no alignment geometry."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "karond-chauraha",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "krishi-upaj-mandi",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "dig-bungalow",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "sindhi-colony",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "nadra-bus-stand",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "railway-station",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "aishbagh",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "pul-bogda",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.429998,
+          23.2477971
+        ]
+      },
+      "properties": {
+        "station_id": "subhash-nagar",
+        "confidence": "PROVISIONAL",
+        "source": {
+          "source_url": "https://www.openstreetmap.org/node/7944284569",
+          "source_title": "OpenStreetMap nodes (railway=station, station=subway), Overpass API query",
+          "publisher": "OpenStreetMap contributors (ODbL 1.0)",
+          "publication_date": "2026-11-29",
+          "verified_on": "2026-11-29"
+        },
+        "entrances": null,
+        "attribution": "© OpenStreetMap contributors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4315823,
+          23.2402447
+        ]
+      },
+      "properties": {
+        "station_id": "kendriya-vidyalaya",
+        "confidence": "PROVISIONAL",
+        "source": {
+          "source_url": "https://www.openstreetmap.org/node/7944284557",
+          "source_title": "OpenStreetMap nodes (railway=station, station=subway), Overpass API query",
+          "publisher": "OpenStreetMap contributors (ODbL 1.0)",
+          "publication_date": "2026-11-29",
+          "verified_on": "2026-11-29"
+        },
+        "entrances": null,
+        "attribution": "© OpenStreetMap contributors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4316668,
+          23.2324642
+        ]
+      },
+      "properties": {
+        "station_id": "board-office-chauraha",
+        "confidence": "PROVISIONAL",
+        "source": {
+          "source_url": "https://www.openstreetmap.org/node/7944284563",
+          "source_title": "OpenStreetMap nodes (railway=station, station=subway), Overpass API query",
+          "publisher": "OpenStreetMap contributors (ODbL 1.0)",
+          "publication_date": "2026-11-29",
+          "verified_on": "2026-11-29"
+        },
+        "entrances": null,
+        "attribution": "© OpenStreetMap contributors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4352055,
+          23.2276529
+        ]
+      },
+      "properties": {
+        "station_id": "mp-nagar",
+        "confidence": "PROVISIONAL",
+        "source": {
+          "source_url": "https://www.openstreetmap.org/node/7944284579",
+          "source_title": "OpenStreetMap nodes (railway=station, station=subway), Overpass API query",
+          "publisher": "OpenStreetMap contributors (ODbL 1.0)",
+          "publication_date": "2026-11-29",
+          "verified_on": "2026-11-29"
+        },
+        "entrances": null,
+        "attribution": "© OpenStreetMap contributors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4383506,
+          23.2212714
+        ]
+      },
+      "properties": {
+        "station_id": "rani-kamalapati-railway-station",
+        "confidence": "PROVISIONAL",
+        "source": {
+          "source_url": "https://www.openstreetmap.org/node/7944284578",
+          "source_title": "OpenStreetMap nodes (railway=station, station=subway), Overpass API query",
+          "publisher": "OpenStreetMap contributors (ODbL 1.0)",
+          "publication_date": "2026-11-29",
+          "verified_on": "2026-11-29"
+        },
+        "entrances": null,
+        "attribution": "© OpenStreetMap contributors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4432707,
+          23.216162
+        ]
+      },
+      "properties": {
+        "station_id": "drm-office",
+        "confidence": "PROVISIONAL",
+        "source": {
+          "source_url": "https://www.openstreetmap.org/node/7944284567",
+          "source_title": "OpenStreetMap nodes (railway=station, station=subway), Overpass API query",
+          "publisher": "OpenStreetMap contributors (ODbL 1.0)",
+          "publication_date": "2026-11-29",
+          "verified_on": "2026-11-29"
+        },
+        "entrances": null,
+        "attribution": "© OpenStreetMap contributors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4510393,
+          23.2164843
+        ]
+      },
+      "properties": {
+        "station_id": "alkapuri",
+        "confidence": "PROVISIONAL",
+        "source": {
+          "source_url": "https://www.openstreetmap.org/node/7944284568",
+          "source_title": "OpenStreetMap nodes (railway=station, station=subway), Overpass API query",
+          "publisher": "OpenStreetMap contributors (ODbL 1.0)",
+          "publication_date": "2026-11-29",
+          "verified_on": "2026-11-29"
+        },
+        "entrances": null,
+        "attribution": "© OpenStreetMap contributors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.456049,
+          23.2098432
+        ]
+      },
+      "properties": {
+        "station_id": "aiims",
+        "confidence": "PROVISIONAL",
+        "source": {
+          "source_url": "https://www.openstreetmap.org/node/7944284573",
+          "source_title": "OpenStreetMap nodes (railway=station, station=subway), Overpass API query",
+          "publisher": "OpenStreetMap contributors (ODbL 1.0)",
+          "publication_date": "2026-11-29",
+          "verified_on": "2026-11-29"
+        },
+        "entrances": null,
+        "attribution": "© OpenStreetMap contributors"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "bhadbhada-chauraha",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "depot-chauraha",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "jawahar-chowk",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "roshanpura-chauraha",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "kushabhau-thakre-hall",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "parade-ground",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "prabhat-chauraha",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "govindpura",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "govindpura-industrial-area",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "jk-road",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "indrapuri",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "piplani",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "station_id": "ratnagiri-tiraha",
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "entrances": null,
+        "note": "No official coordinates found; not mapped in OpenStreetMap as of verified_on."
+      }
+    }
+  ]
+}

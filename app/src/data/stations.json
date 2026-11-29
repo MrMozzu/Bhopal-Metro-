@@ -1,0 +1,3176 @@
+{
+  "dataset_version": "1.0.0-stage1",
+  "verified_on": "2026-11-29",
+  "stations": [
+    {
+      "id": "karond-chauraha",
+      "name_en": {
+        "value": "Karond Chauraha",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "करोंद चौराहा",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 1,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Karond Circle",
+          "source": {
+            "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-bhopal-metro-rail-project-comprising-two-corridors/",
+            "source_title": "Cabinet approves Bhopal Metro Rail Project comprising two corridors",
+            "publisher": "Prime Minister's Office, Government of India",
+            "publication_date": "2018-10-03",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "name": "Karond",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "krishi-upaj-mandi",
+      "name_en": {
+        "value": "Krishi Upaj Mandi",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "कृषि उपज मंडी",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 2,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Krishi Mandi",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "dig-bungalow",
+      "name_en": {
+        "value": "DIG Bungalow",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "डी आई जी बंगला",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 3,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "sindhi-colony",
+      "name_en": {
+        "value": "Sindhi Colony",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "सिन्धी कॉलोनी",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 4,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "nadra-bus-stand",
+      "name_en": {
+        "value": "Nadra Bus Stand",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "नादरा बस स्टैंड",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 5,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "UNDERGROUND",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": 19
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "railway-station",
+      "name_en": {
+        "value": "Railway Station",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "रेलवे स्टेशन",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 6,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Bhopal Railway Station",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "name": "Bhopal Railway Station",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "UNDERGROUND",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": 19
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "aishbagh",
+      "name_en": {
+        "value": "Aishbagh",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "ऐशबाग",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 7,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Aish Bag Crossing",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "pul-bogda",
+      "name_en": {
+        "value": "Pul Bogda",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "पुल बोगदा",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 8,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        },
+        {
+          "line": "blue",
+          "sequence": 7,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Pool Bogda",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": {
+        "lines": [
+          "orange",
+          "blue"
+        ],
+        "planned": {
+          "value": true,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          },
+          "note": "Map note: 'Pul Bogda is an Interchange Station.'"
+        },
+        "transfer_operational": {
+          "value": false,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          },
+          "note": "Station is not in the operational section (PIB 20 Dec 2025). Physical transfer not built/verified; no transfer edge."
+        }
+      }
+    },
+    {
+      "id": "subhash-nagar",
+      "name_en": {
+        "value": "Subhash Nagar",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "सुभाष नगर",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 9,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": "SBNG",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+          "source_title": "Time Table For Bhopal Metro Operations : Sunday/Holidays",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2026-09-15",
+          "verified_on": "2026-11-29",
+          "page": 1
+        }
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+          "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+          "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+          "publication_date": "2025-12-20",
+          "verified_on": "2026-11-29"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-12-20",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          },
+          "confidence": "VERIFIED",
+          "note": "Orange Line Priority Corridor inaugurated. Station appears in current MPMRCL weekday and Sunday timetables."
+        }
+      ],
+      "status": "OPERATIONAL",
+      "interchange": null
+    },
+    {
+      "id": "kendriya-vidyalaya",
+      "name_en": {
+        "value": "Kendriya Vidyalaya",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "केंद्रीय विद्यालय",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 10,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "केन्द्रीय विद्यालय",
+          "source": {
+            "source_url": "https://www.mpmetrorail.com/uploads/media/bhopal_metro_fare_matrix.pdf",
+            "source_title": "Bhopal Metro Fare Matrix / भोपाल मेट्रो किराया तालिका",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2026-08-31",
+            "verified_on": "2026-11-29"
+          }
+        }
+      ],
+      "code": {
+        "value": "KVDY",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+          "source_title": "Time Table For Bhopal Metro Operations : Sunday/Holidays",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2026-09-15",
+          "verified_on": "2026-11-29",
+          "page": 1
+        }
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+          "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+          "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+          "publication_date": "2025-12-20",
+          "verified_on": "2026-11-29"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-12-20",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          },
+          "confidence": "VERIFIED",
+          "note": "Orange Line Priority Corridor inaugurated. Station appears in current MPMRCL weekday and Sunday timetables."
+        }
+      ],
+      "status": "OPERATIONAL",
+      "interchange": null
+    },
+    {
+      "id": "board-office-chauraha",
+      "name_en": {
+        "value": "Board Office Chauraha",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "बोर्ड ऑफिस चौराहा",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 11,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": "BOC",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+          "source_title": "Time Table For Bhopal Metro Operations : Sunday/Holidays",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2026-09-15",
+          "verified_on": "2026-11-29",
+          "page": 1
+        }
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+          "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+          "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+          "publication_date": "2025-12-20",
+          "verified_on": "2026-11-29"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-12-20",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          },
+          "confidence": "VERIFIED",
+          "note": "Orange Line Priority Corridor inaugurated. Station appears in current MPMRCL weekday and Sunday timetables."
+        }
+      ],
+      "status": "OPERATIONAL",
+      "interchange": null
+    },
+    {
+      "id": "mp-nagar",
+      "name_en": {
+        "value": "MP Nagar",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "एम पी नगर",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 12,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "एमपी नगर",
+          "source": {
+            "source_url": "https://www.mpmetrorail.com/uploads/media/bhopal_metro_fare_matrix.pdf",
+            "source_title": "Bhopal Metro Fare Matrix / भोपाल मेट्रो किराया तालिका",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2026-08-31",
+            "verified_on": "2026-11-29"
+          }
+        }
+      ],
+      "code": {
+        "value": "MPNR",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+          "source_title": "Time Table For Bhopal Metro Operations : Sunday/Holidays",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2026-09-15",
+          "verified_on": "2026-11-29",
+          "page": 1
+        }
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+          "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+          "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+          "publication_date": "2025-12-20",
+          "verified_on": "2026-11-29"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-12-20",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          },
+          "confidence": "VERIFIED",
+          "note": "Orange Line Priority Corridor inaugurated. Station appears in current MPMRCL weekday and Sunday timetables."
+        }
+      ],
+      "status": "OPERATIONAL",
+      "interchange": null
+    },
+    {
+      "id": "rani-kamalapati-railway-station",
+      "name_en": {
+        "value": "Rani Kamalapati Railway Station",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "रानी कमलापति रेलवे स्टेशन",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 13,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Rani Kamlapati",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "name": "Rani Kamalapati",
+          "source": {
+            "source_url": "https://www.mpmetrorail.com/uploads/media/bhopal_metro_fare_matrix.pdf",
+            "source_title": "Bhopal Metro Fare Matrix / भोपाल मेट्रो किराया तालिका",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2026-08-31",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "name": "रानी कमलापति",
+          "source": {
+            "source_url": "https://www.mpmetrorail.com/uploads/media/bhopal_metro_fare_matrix.pdf",
+            "source_title": "Bhopal Metro Fare Matrix / भोपाल मेट्रो किराया तालिका",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2026-08-31",
+            "verified_on": "2026-11-29"
+          }
+        }
+      ],
+      "code": {
+        "value": "RKPS",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+          "source_title": "Time Table For Bhopal Metro Operations : Sunday/Holidays",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2026-09-15",
+          "verified_on": "2026-11-29",
+          "page": 1
+        }
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+          "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+          "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+          "publication_date": "2025-12-20",
+          "verified_on": "2026-11-29"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-12-20",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          },
+          "confidence": "VERIFIED",
+          "note": "Orange Line Priority Corridor inaugurated. Station appears in current MPMRCL weekday and Sunday timetables."
+        }
+      ],
+      "status": "OPERATIONAL",
+      "interchange": null
+    },
+    {
+      "id": "drm-office",
+      "name_en": {
+        "value": "DRM Office",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "डी आर एम ऑफिस",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 14,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "डीआरएम ऑफिस",
+          "source": {
+            "source_url": "https://www.mpmetrorail.com/uploads/media/bhopal_metro_fare_matrix.pdf",
+            "source_title": "Bhopal Metro Fare Matrix / भोपाल मेट्रो किराया तालिका",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2026-08-31",
+            "verified_on": "2026-11-29"
+          }
+        }
+      ],
+      "code": {
+        "value": "DRMO",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+          "source_title": "Time Table For Bhopal Metro Operations : Sunday/Holidays",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2026-09-15",
+          "verified_on": "2026-11-29",
+          "page": 1
+        }
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+          "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+          "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+          "publication_date": "2025-12-20",
+          "verified_on": "2026-11-29"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-12-20",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          },
+          "confidence": "VERIFIED",
+          "note": "Orange Line Priority Corridor inaugurated. Station appears in current MPMRCL weekday and Sunday timetables."
+        }
+      ],
+      "status": "OPERATIONAL",
+      "interchange": null
+    },
+    {
+      "id": "alkapuri",
+      "name_en": {
+        "value": "Alkapuri",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "अलकापुरी",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 15,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": "ALKR",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+          "source_title": "Time Table For Bhopal Metro Operations : Sunday/Holidays",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2026-09-15",
+          "verified_on": "2026-11-29",
+          "page": 1
+        }
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+          "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+          "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+          "publication_date": "2025-12-20",
+          "verified_on": "2026-11-29"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-12-20",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          },
+          "confidence": "VERIFIED",
+          "note": "Orange Line Priority Corridor inaugurated. Station appears in current MPMRCL weekday and Sunday timetables."
+        }
+      ],
+      "status": "OPERATIONAL",
+      "interchange": null
+    },
+    {
+      "id": "aiims",
+      "name_en": {
+        "value": "AIIMS",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "एम्स",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "orange",
+          "sequence": 16,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": "AMSB",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+          "source_title": "Time Table For Bhopal Metro Operations : Sunday/Holidays",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2026-09-15",
+          "verified_on": "2026-11-29",
+          "page": 1
+        }
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+          "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+          "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+          "publication_date": "2025-12-20",
+          "verified_on": "2026-11-29"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        },
+        {
+          "status": "OPERATIONAL",
+          "effective_date": "2025-12-20",
+          "source": {
+            "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+            "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+            "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+            "publication_date": "2025-12-20",
+            "verified_on": "2026-11-29"
+          },
+          "confidence": "VERIFIED",
+          "note": "Orange Line Priority Corridor inaugurated. Station appears in current MPMRCL weekday and Sunday timetables."
+        }
+      ],
+      "status": "OPERATIONAL",
+      "interchange": null
+    },
+    {
+      "id": "bhadbhada-chauraha",
+      "name_en": {
+        "value": "Bhadbhada Chauraha",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "भदभदा चौराहा",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 1,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Bhadbhada Square",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        },
+        {
+          "name": "Bhadbhada Square",
+          "source": {
+            "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-bhopal-metro-rail-project-comprising-two-corridors/",
+            "source_title": "Cabinet approves Bhopal Metro Rail Project comprising two corridors",
+            "publisher": "Prime Minister's Office, Government of India",
+            "publication_date": "2018-10-03",
+            "verified_on": "2026-11-29"
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "depot-chauraha",
+      "name_en": {
+        "value": "Depot Chauraha",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "डिपो चौराहा",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 2,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Depot Square",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "jawahar-chowk",
+      "name_en": {
+        "value": "Jawahar Chowk",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "जवाहर चौक",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 3,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "roshanpura-chauraha",
+      "name_en": {
+        "value": "Roshanpura Chauraha",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "रोशनपुरा चौराहा",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 4,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Roshanpura Square",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "kushabhau-thakre-hall",
+      "name_en": {
+        "value": "Kushabhau Thakre Hall",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "कुशाभाऊ ठाकरे हॉल",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 5,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "parade-ground",
+      "name_en": {
+        "value": "Parade Ground",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "परेड ग्राउंड",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 6,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "prabhat-chauraha",
+      "name_en": {
+        "value": "Prabhat Chauraha",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "प्रभात चौराहा",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 8,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Prabhat Square",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "govindpura",
+      "name_en": {
+        "value": "Govindpura",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "गोविंदपुरा",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 9,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "govindpura-industrial-area",
+      "name_en": {
+        "value": "Govindpura Industrial Area",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "गोविंदपुरा इंडस्ट्रियल एरिया",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 10,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Govindpura Ind. Area",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "jk-road",
+      "name_en": {
+        "value": "JK Road",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "जे के रोड",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 11,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "JK Roads",
+          "source": {
+            "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+            "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+            "publication_date": "2024-02-28",
+            "verified_on": "2026-11-29",
+            "page": 19
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "indrapuri",
+      "name_en": {
+        "value": "Indrapuri",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "इंद्रपुरी",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 12,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "piplani",
+      "name_en": {
+        "value": "Piplani",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "पिपलानी",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 13,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    },
+    {
+      "id": "ratnagiri-tiraha",
+      "name_en": {
+        "value": "Ratnagiri Tiraha",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "रत्नागिरी तिराहा",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "lines": [
+        {
+          "line": "blue",
+          "sequence": 14,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "RatnagiriTiraha",
+          "source": {
+            "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-bhopal-metro-rail-project-comprising-two-corridors/",
+            "source_title": "Cabinet approves Bhopal Metro Rail Project comprising two corridors",
+            "publisher": "Prime Minister's Office, Government of India",
+            "publication_date": "2018-10-03",
+            "verified_on": "2026-11-29"
+          }
+        }
+      ],
+      "code": {
+        "value": null,
+        "confidence": "UNVERIFIED",
+        "source": null,
+        "note": "No official station code published for non-operational stations."
+      },
+      "structure": {
+        "value": "ELEVATED",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://www.eib.org/attachments/registers/204260112.pdf",
+          "source_title": "Social Impact Assessment (SIA) and Resettlement Action Plan (RAP) for Bhopal Metro Rail Project - Final Report",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd (hosted by European Investment Bank)",
+          "publication_date": "2024-02-28",
+          "verified_on": "2026-11-29",
+          "page": "18-19"
+        }
+      },
+      "status_history": [
+        {
+          "status": "APPROVED",
+          "effective_date": "2024-08-22",
+          "source": {
+            "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+            "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+            "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+            "publication_date": "2024-08-23",
+            "verified_on": "2026-11-29",
+            "page": 3
+          },
+          "confidence": "VERIFIED",
+          "note": "Alignment notified under Metro Railways (Construction of Works) Act. Project approved by Union Cabinet 2018-10-03 (PMO)."
+        }
+      ],
+      "status": "APPROVED",
+      "interchange": null
+    }
+  ],
+  "lines": [
+    {
+      "id": "orange",
+      "name_en": {
+        "value": "Orange Line",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "ऑरेंज लाइन",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "termini": [
+        "karond-chauraha",
+        "aiims"
+      ],
+      "length_km": {
+        "value": 16.74,
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+          "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2024-04-30",
+          "verified_on": "2026-11-29"
+        },
+        "note": "Same value in PIB 20 Dec 2025. See conflicts."
+      },
+      "segments": [
+        {
+          "from": "karond-chauraha",
+          "to": "krishi-upaj-mandi",
+          "distance_km": 1.45,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "krishi-upaj-mandi",
+          "to": "dig-bungalow",
+          "distance_km": 1.19,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "dig-bungalow",
+          "to": "sindhi-colony",
+          "distance_km": 0.95,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "sindhi-colony",
+          "to": "nadra-bus-stand",
+          "distance_km": 1.85,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "nadra-bus-stand",
+          "to": "railway-station",
+          "distance_km": 0.81,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "railway-station",
+          "to": "aishbagh",
+          "distance_km": 1.51,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "aishbagh",
+          "to": "pul-bogda",
+          "distance_km": 0.78,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "pul-bogda",
+          "to": "subhash-nagar",
+          "distance_km": 0.68,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "subhash-nagar",
+          "to": "kendriya-vidyalaya",
+          "distance_km": 0.97,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "kendriya-vidyalaya",
+          "to": "board-office-chauraha",
+          "distance_km": 0.93,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "board-office-chauraha",
+          "to": "mp-nagar",
+          "distance_km": 0.64,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "mp-nagar",
+          "to": "rani-kamalapati-railway-station",
+          "distance_km": 0.77,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "rani-kamalapati-railway-station",
+          "to": "drm-office",
+          "distance_km": 0.84,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "drm-office",
+          "to": "alkapuri",
+          "distance_km": 0.79,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "alkapuri",
+          "to": "aiims",
+          "distance_km": 1.15,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name_en": {
+        "value": "Blue Line",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 3
+        }
+      },
+      "name_hi": {
+        "value": "ब्लू लाइन",
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/16-2025-2/247.pdf",
+          "source_title": "Gazette of India Extraordinary, Part II Sec 3(ii), S.O. 3587(E), MoHUA (MRTS-II) notification adding Bhopal metro alignment to Schedule of Metro Railways (Construction of Works) Act, 1978",
+          "publisher": "Ministry of Housing and Urban Affairs, Government of India (copy hosted by MP Vidhan Sabha)",
+          "publication_date": "2024-08-23",
+          "verified_on": "2026-11-29",
+          "page": 2
+        }
+      },
+      "termini": [
+        "bhadbhada-chauraha",
+        "ratnagiri-tiraha"
+      ],
+      "length_km": {
+        "value": 14.16,
+        "confidence": "VERIFIED",
+        "source": {
+          "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+          "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+          "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+          "publication_date": "2024-04-30",
+          "verified_on": "2026-11-29"
+        },
+        "note": "Same value in PIB 20 Dec 2025. See conflicts."
+      },
+      "segments": [
+        {
+          "from": "bhadbhada-chauraha",
+          "to": "depot-chauraha",
+          "distance_km": 1.31,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "depot-chauraha",
+          "to": "jawahar-chowk",
+          "distance_km": 0.73,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "jawahar-chowk",
+          "to": "roshanpura-chauraha",
+          "distance_km": 1.08,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "roshanpura-chauraha",
+          "to": "kushabhau-thakre-hall",
+          "distance_km": 0.69,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "kushabhau-thakre-hall",
+          "to": "parade-ground",
+          "distance_km": 0.75,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "parade-ground",
+          "to": "pul-bogda",
+          "distance_km": 1.78,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "pul-bogda",
+          "to": "prabhat-chauraha",
+          "distance_km": 1.14,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "prabhat-chauraha",
+          "to": "govindpura",
+          "distance_km": 0.55,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "govindpura",
+          "to": "govindpura-industrial-area",
+          "distance_km": 0.62,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "govindpura-industrial-area",
+          "to": "jk-road",
+          "distance_km": 1.16,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "jk-road",
+          "to": "indrapuri",
+          "distance_km": 0.82,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "indrapuri",
+          "to": "piplani",
+          "distance_km": 0.73,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        },
+        {
+          "from": "piplani",
+          "to": "ratnagiri-tiraha",
+          "distance_km": 0.68,
+          "confidence": "VERIFIED",
+          "source": {
+            "source_url": "https://mpmetrorail.com/uploads/media/2024_04_30_BH_Aln_Map_Distances.jpg",
+            "source_title": "Bhopal Metro Rail Project - Alignment (map with inter-station distances)",
+            "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+            "publication_date": "2024-04-30",
+            "verified_on": "2026-11-29"
+          }
+        }
+      ]
+    }
+  ]
+}

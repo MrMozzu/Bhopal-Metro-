@@ -1,0 +1,40 @@
+{
+  "dataset_version": "1.0.0-stage1",
+  "verified_on": "2026-11-29",
+  "status": "PUBLISHED",
+  "reason": "MPMRCL shows no dated passenger notices. Only dated official announcements are listed here.",
+  "notices": [
+    {
+      "id": "pib-2025-12-20-inauguration",
+      "date": "2025-12-20",
+      "title_en": "Bhopal Metro Orange Line Priority Corridor inaugurated",
+      "title_hi": "भोपाल मेट्रो ऑरेंज लाइन प्रायोरिटी कॉरिडोर का उद्घाटन",
+      "body_en": "The priority stretch of approximately 7 km with eight elevated stations opened: AIIMS, Alkapuri, DRM Office, Rani Kamalapati, MP Nagar, Board Office Chauraha, Kendriya Vidyalaya and Subhash Nagar.",
+      "body_hi": "लगभग 7 किमी के प्रायोरिटी खंड पर आठ एलिवेटेड स्टेशन शुरू हुए: एम्स, अलकापुरी, डी आर एम ऑफिस, रानी कमलापति, एम पी नगर, बोर्ड ऑफिस चौराहा, केंद्रीय विद्यालय और सुभाष नगर।",
+      "source": {
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207030&lang=1&reg=3",
+        "source_title": "Union Minister Shri Manohar Lal and CM Madhya Pradesh Dr Mohan Yadav inaugurates Bhopal Metro today (Release ID 2207030)",
+        "publisher": "Press Information Bureau, Ministry of Housing & Urban Affairs",
+        "publication_date": "2025-12-20",
+        "verified_on": "2026-11-29"
+      },
+      "confidence": "VERIFIED"
+    },
+    {
+      "id": "mpmrcl-2026-09-15-sunday-timetable",
+      "date": "2026-09-15",
+      "title_en": "Sunday / Holiday timetable in effect",
+      "title_hi": "रविवार / अवकाश समय-सारणी लागू",
+      "body_en": "MPMRCL Sunday and holiday timetable for Subhash Nagar – AIIMS, effective 15 September 2026 (date from the file name).",
+      "body_hi": "सुभाष नगर – एम्स के लिए MPMRCL की रविवार व अवकाश समय-सारणी, 15 सितंबर 2026 से लागू (तिथि फ़ाइल नाम से)।",
+      "source": {
+        "source_url": "https://www.mpmetrorail.com/uploads/media/Timetable_wef_150926_SundayH.pdf",
+        "source_title": "Time Table For Bhopal Metro Operations : Sunday/Holidays",
+        "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+        "publication_date": "2026-09-15",
+        "verified_on": "2026-11-29"
+      },
+      "confidence": "VERIFIED"
+    }
+  ]
+}

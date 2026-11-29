@@ -1,0 +1,22 @@
+# Raw downloaded source documents (83 MB). Re-download from the URLs in source_register.csv.
+_sources_raw/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

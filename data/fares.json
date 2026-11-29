@@ -1,0 +1,389 @@
+{
+  "dataset_version": "1.0.0-stage1",
+  "verified_on": "2026-11-29",
+  "status": "PUBLISHED",
+  "confidence": "VERIFIED",
+  "source": {
+    "source_url": "https://www.mpmetrorail.com/uploads/media/bhopal_metro_fare_matrix.pdf",
+    "source_title": "Bhopal Metro Fare Matrix / भोपाल मेट्रो किराया तालिका",
+    "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+    "publication_date": "2026-08-31",
+    "verified_on": "2026-11-29",
+    "page": 1
+  },
+  "applies_to": "All passengers (chart note).",
+  "currency": "INR",
+  "matrix": [
+    {
+      "from": "subhash-nagar",
+      "to": "subhash-nagar",
+      "fare_inr": 20
+    },
+    {
+      "from": "subhash-nagar",
+      "to": "kendriya-vidyalaya",
+      "fare_inr": 20
+    },
+    {
+      "from": "subhash-nagar",
+      "to": "board-office-chauraha",
+      "fare_inr": 20
+    },
+    {
+      "from": "subhash-nagar",
+      "to": "mp-nagar",
+      "fare_inr": 30
+    },
+    {
+      "from": "subhash-nagar",
+      "to": "rani-kamalapati-railway-station",
+      "fare_inr": 30
+    },
+    {
+      "from": "subhash-nagar",
+      "to": "drm-office",
+      "fare_inr": 30
+    },
+    {
+      "from": "subhash-nagar",
+      "to": "alkapuri",
+      "fare_inr": 40
+    },
+    {
+      "from": "subhash-nagar",
+      "to": "aiims",
+      "fare_inr": 40
+    },
+    {
+      "from": "kendriya-vidyalaya",
+      "to": "subhash-nagar",
+      "fare_inr": 20
+    },
+    {
+      "from": "kendriya-vidyalaya",
+      "to": "kendriya-vidyalaya",
+      "fare_inr": 20
+    },
+    {
+      "from": "kendriya-vidyalaya",
+      "to": "board-office-chauraha",
+      "fare_inr": 20
+    },
+    {
+      "from": "kendriya-vidyalaya",
+      "to": "mp-nagar",
+      "fare_inr": 20
+    },
+    {
+      "from": "kendriya-vidyalaya",
+      "to": "rani-kamalapati-railway-station",
+      "fare_inr": 30
+    },
+    {
+      "from": "kendriya-vidyalaya",
+      "to": "drm-office",
+      "fare_inr": 30
+    },
+    {
+      "from": "kendriya-vidyalaya",
+      "to": "alkapuri",
+      "fare_inr": 30
+    },
+    {
+      "from": "kendriya-vidyalaya",
+      "to": "aiims",
+      "fare_inr": 40
+    },
+    {
+      "from": "board-office-chauraha",
+      "to": "subhash-nagar",
+      "fare_inr": 20
+    },
+    {
+      "from": "board-office-chauraha",
+      "to": "kendriya-vidyalaya",
+      "fare_inr": 20
+    },
+    {
+      "from": "board-office-chauraha",
+      "to": "board-office-chauraha",
+      "fare_inr": 20
+    },
+    {
+      "from": "board-office-chauraha",
+      "to": "mp-nagar",
+      "fare_inr": 20
+    },
+    {
+      "from": "board-office-chauraha",
+      "to": "rani-kamalapati-railway-station",
+      "fare_inr": 20
+    },
+    {
+      "from": "board-office-chauraha",
+      "to": "drm-office",
+      "fare_inr": 30
+    },
+    {
+      "from": "board-office-chauraha",
+      "to": "alkapuri",
+      "fare_inr": 30
+    },
+    {
+      "from": "board-office-chauraha",
+      "to": "aiims",
+      "fare_inr": 30
+    },
+    {
+      "from": "mp-nagar",
+      "to": "subhash-nagar",
+      "fare_inr": 30
+    },
+    {
+      "from": "mp-nagar",
+      "to": "kendriya-vidyalaya",
+      "fare_inr": 20
+    },
+    {
+      "from": "mp-nagar",
+      "to": "board-office-chauraha",
+      "fare_inr": 20
+    },
+    {
+      "from": "mp-nagar",
+      "to": "mp-nagar",
+      "fare_inr": 20
+    },
+    {
+      "from": "mp-nagar",
+      "to": "rani-kamalapati-railway-station",
+      "fare_inr": 20
+    },
+    {
+      "from": "mp-nagar",
+      "to": "drm-office",
+      "fare_inr": 20
+    },
+    {
+      "from": "mp-nagar",
+      "to": "alkapuri",
+      "fare_inr": 30
+    },
+    {
+      "from": "mp-nagar",
+      "to": "aiims",
+      "fare_inr": 30
+    },
+    {
+      "from": "rani-kamalapati-railway-station",
+      "to": "subhash-nagar",
+      "fare_inr": 30
+    },
+    {
+      "from": "rani-kamalapati-railway-station",
+      "to": "kendriya-vidyalaya",
+      "fare_inr": 30
+    },
+    {
+      "from": "rani-kamalapati-railway-station",
+      "to": "board-office-chauraha",
+      "fare_inr": 20
+    },
+    {
+      "from": "rani-kamalapati-railway-station",
+      "to": "mp-nagar",
+      "fare_inr": 20
+    },
+    {
+      "from": "rani-kamalapati-railway-station",
+      "to": "rani-kamalapati-railway-station",
+      "fare_inr": 20
+    },
+    {
+      "from": "rani-kamalapati-railway-station",
+      "to": "drm-office",
+      "fare_inr": 20
+    },
+    {
+      "from": "rani-kamalapati-railway-station",
+      "to": "alkapuri",
+      "fare_inr": 20
+    },
+    {
+      "from": "rani-kamalapati-railway-station",
+      "to": "aiims",
+      "fare_inr": 30
+    },
+    {
+      "from": "drm-office",
+      "to": "subhash-nagar",
+      "fare_inr": 30
+    },
+    {
+      "from": "drm-office",
+      "to": "kendriya-vidyalaya",
+      "fare_inr": 30
+    },
+    {
+      "from": "drm-office",
+      "to": "board-office-chauraha",
+      "fare_inr": 30
+    },
+    {
+      "from": "drm-office",
+      "to": "mp-nagar",
+      "fare_inr": 30
+    },
+    {
+      "from": "drm-office",
+      "to": "rani-kamalapati-railway-station",
+      "fare_inr": 20
+    },
+    {
+      "from": "drm-office",
+      "to": "drm-office",
+      "fare_inr": 20
+    },
+    {
+      "from": "drm-office",
+      "to": "alkapuri",
+      "fare_inr": 20
+    },
+    {
+      "from": "drm-office",
+      "to": "aiims",
+      "fare_inr": 20
+    },
+    {
+      "from": "alkapuri",
+      "to": "subhash-nagar",
+      "fare_inr": 40
+    },
+    {
+      "from": "alkapuri",
+      "to": "kendriya-vidyalaya",
+      "fare_inr": 30
+    },
+    {
+      "from": "alkapuri",
+      "to": "board-office-chauraha",
+      "fare_inr": 30
+    },
+    {
+      "from": "alkapuri",
+      "to": "mp-nagar",
+      "fare_inr": 30
+    },
+    {
+      "from": "alkapuri",
+      "to": "rani-kamalapati-railway-station",
+      "fare_inr": 20
+    },
+    {
+      "from": "alkapuri",
+      "to": "drm-office",
+      "fare_inr": 20
+    },
+    {
+      "from": "alkapuri",
+      "to": "alkapuri",
+      "fare_inr": 20
+    },
+    {
+      "from": "alkapuri",
+      "to": "aiims",
+      "fare_inr": 20
+    },
+    {
+      "from": "aiims",
+      "to": "subhash-nagar",
+      "fare_inr": 40
+    },
+    {
+      "from": "aiims",
+      "to": "kendriya-vidyalaya",
+      "fare_inr": 40
+    },
+    {
+      "from": "aiims",
+      "to": "board-office-chauraha",
+      "fare_inr": 30
+    },
+    {
+      "from": "aiims",
+      "to": "mp-nagar",
+      "fare_inr": 30
+    },
+    {
+      "from": "aiims",
+      "to": "rani-kamalapati-railway-station",
+      "fare_inr": 30
+    },
+    {
+      "from": "aiims",
+      "to": "drm-office",
+      "fare_inr": 20
+    },
+    {
+      "from": "aiims",
+      "to": "alkapuri",
+      "fare_inr": 20
+    },
+    {
+      "from": "aiims",
+      "to": "aiims",
+      "fare_inr": 20
+    }
+  ],
+  "known_issues": [
+    {
+      "type": "ASYMMETRIC_FARE",
+      "from": "mp-nagar",
+      "to": "drm-office",
+      "fare_ab": 20,
+      "fare_ba": 30,
+      "note": "Published chart is not symmetric for this pair. Show the value for the direction travelled and flag; confirm with MPMRCL."
+    }
+  ],
+  "discounts": {
+    "source": {
+      "source_url": "https://www.mpmetrorail.com/uploads/media/promotional_and_discount_.pdf",
+      "source_title": "Discount & Promotional Benefits",
+      "publisher": "Madhya Pradesh Metro Rail Corporation Ltd",
+      "publication_date": "2026-08-31",
+      "verified_on": "2026-11-29",
+      "page": 1
+    },
+    "confidence": "VERIFIED",
+    "return_journey_ticket_pct": 5,
+    "group_ticket_pct": 10,
+    "wallet_recharge_benefit": [
+      {
+        "min_inr": 1,
+        "max_inr": 199,
+        "benefit_pct": 0
+      },
+      {
+        "min_inr": 200,
+        "max_inr": 499,
+        "benefit_pct": 8
+      },
+      {
+        "min_inr": 500,
+        "max_inr": 999,
+        "benefit_pct": 10
+      },
+      {
+        "min_inr": 1000,
+        "max_inr": 1499,
+        "benefit_pct": 12
+      },
+      {
+        "min_inr": 1500,
+        "max_inr": 2000,
+        "benefit_pct": 15
+      }
+    ],
+    "note": "Group size definition and terms not published in this document."
+  }
+}
