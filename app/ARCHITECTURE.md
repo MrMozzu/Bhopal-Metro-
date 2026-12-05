@@ -43,3 +43,9 @@ app/
 - Status is shown by colour **and** shape: an open station is a solid line with a filled ring; a station not yet open is a dashed line with a hollow dashed ring; the planned interchange is a dashed square.
 - Every data screen ends with `SourceInfo` (publisher, title, date, link, last verified).
 - The schematic map is labelled as not to scale and not the alignment. The geographic map shows OSM points only (Provisional badge, ODbL attribution), with no lines.
+
+## Map gestures and tracking
+
+- `components/ZoomPanView.tsx` uses Gesture Handler v3 hooks and Reanimated: pinch (zooms around the fingers), pan, double-tap zoom, and tap. A tap is converted back to map coordinates and matched with `hitTest`, so station taps work at any zoom level.
+- **Scheduled trains:** `domain/schedule.ts → scheduledTrainPositions` interpolates between published stop times. The map labels these "scheduled, not live".
+- **Nearest station / trip progress:** `hooks/useLocation.ts` uses foreground GPS, started only by the user. `domain/geo.ts` snaps your position to the nearest station that has coordinates (PROVISIONAL OSM points), never to one without. Trip alerts vibrate when the next stop is your destination. They only work while the app is open, because background location needs a custom build.

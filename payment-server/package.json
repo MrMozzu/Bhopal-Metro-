@@ -1,0 +1,13 @@
+{
+  "name": "bhopal-metro-demo-payment-server",
+  "private": true,
+  "type": "module",
+  "description": "Razorpay TEST-mode payment server for the Bhopal Metro demo app. Issues DEMO tickets only.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

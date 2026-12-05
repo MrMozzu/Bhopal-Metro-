@@ -10,6 +10,7 @@ export default function More() {
   const { t } = useTranslation();
   const { lang, setLang } = useApp();
   const items: { label: string; icon: keyof typeof Ionicons.glyphMap; href: Href }[] = [
+    { label: t('more.tickets'), icon: 'qr-code-outline', href: '/tickets' },
     { label: t('more.timetable'), icon: 'time-outline', href: '/timetable' },
     { label: t('more.fares'), icon: 'cash-outline', href: '/fares' },
     { label: t('more.notices'), icon: 'megaphone-outline', href: '/notices' },

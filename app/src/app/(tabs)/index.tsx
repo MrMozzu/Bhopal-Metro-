@@ -2,6 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Pressable, View } from 'react-native';
+import { NearestStationCard } from '@/components/Location';
 import { StationPicker } from '@/components/StationPicker';
 import { Button, Card, LineChip, Row, SectionTitle, Screen, SourceInfo, T, useStationName } from '@/components/ui';
 import { lines, lineStations, notices, stations, stationsFile } from '@/domain/data';
@@ -68,6 +69,8 @@ export default function Home() {
         <StationPicker label={t('home.to')} value={to} onChange={setTo} />
         <Button label={t('home.findRoute')} icon="navigate" onPress={() => router.navigate('/plan')} disabled={!from || !to} />
       </Card>
+
+      <NearestStationCard />
 
       <Card>
         <SectionTitle>{t('home.notices')}</SectionTitle>

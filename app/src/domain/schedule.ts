@@ -63,3 +63,50 @@ export function fareFor(f: FaresFile, from: string, to: string): FareLookup | nu
   );
   return { fareInr: entry.fare_inr, asymmetric };
 }
+
+/* ---------- scheduled train positions ---------- */
+
+export interface ScheduledTrainPosition {
+  /** Stable id for this trip within the service day. */
+  key: string;
+  towards: string;
+  /** Train is between `from` and `to` (or standing at `from` when progress is 0). */
+  from: string;
+  to: string;
+  /** 0..1 along the segment, interpolated linearly between scheduled times. */
+  progress: number;
+}
+
+/**
+ * Where trains should be right now according to the published timetable.
+ * This is NOT live tracking: it interpolates between scheduled stop times.
+ */
+export function scheduledTrainPositions(tt: TimetableFile, service: ServiceId, now: Date): ScheduledTrainPosition[] {
+  const svc = tt.services.find((s) => s.id === service);
+  if (!svc) return [];
+  const t = now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
+  const out: ScheduledTrainPosition[] = [];
+  svc.directions.forEach((dir, di) => {
+    dir.trips.forEach((trip, ti) => {
+      const stops = trip.stops;
+      const first = toSec(stops[0].scheduled);
+      const last = toSec(stops[stops.length - 1].scheduled);
+      if (t < first || t > last) return;
+      for (let i = 0; i < stops.length - 1; i++) {
+        const a = toSec(stops[i].scheduled);
+        const b = toSec(stops[i + 1].scheduled);
+        if (t >= a && t <= b) {
+          out.push({
+            key: `${service}-${di}-${ti}`,
+            towards: dir.towards,
+            from: stops[i].station,
+            to: stops[i + 1].station,
+            progress: b === a ? 0 : (t - a) / (b - a),
+          });
+          return;
+        }
+      }
+    });
+  });
+  return out;
+}

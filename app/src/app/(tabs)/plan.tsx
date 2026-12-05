@@ -1,9 +1,11 @@
 import { Ionicons } from '@expo/vector-icons';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
+import { router } from 'expo-router';
 import { Pressable, StyleSheet, View } from 'react-native';
+import { TripTracker } from '@/components/Location';
 import { StationPicker } from '@/components/StationPicker';
-import { Card, LineChip, Notice, Row, SectionTitle, Screen, SourceInfo, T, useLineName, useStationName } from '@/components/ui';
+import { Button, Card, LineChip, Notice, Row, SectionTitle, Screen, SourceInfo, T, useLineName, useStationName } from '@/components/ui';
 import { fares, getStation, lines, stations, stationsFile, timetable } from '@/domain/data';
 import { buildNetwork } from '@/domain/network';
 import { planJourney, type Leg, type PlanResult } from '@/domain/planner';
@@ -123,6 +125,7 @@ function RouteView({ result, from, to }: { result: Extract<PlanResult, { kind: '
           <Stat label={t('plan.fare')} value={fare ? `₹${fare.fareInr}` : t('common.notAvailable')} />
         </Row>
         {fare && <Notice tone={fare.asymmetric ? 'warn' : 'info'}>{fare.asymmetric ? t('plan.fareAsymmetric') : t('plan.fareConfirm')}</Notice>}
+        {fare && <Button icon="ticket-outline" label={t('plan.book')} onPress={() => router.push('/book')} />}
       </Card>
 
       <Card>
@@ -139,6 +142,8 @@ function RouteView({ result, from, to }: { result: Extract<PlanResult, { kind: '
           </View>
         ))}
       </Card>
+
+      <TripTracker key={result.stationIds.join('>')} routeStationIds={result.stationIds} />
 
       {single && trips.length > 0 && (
         <Card>

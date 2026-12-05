@@ -1,31 +1,50 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View, type ScrollViewInstance } from 'react-native';
-import { computeLayout, LegendMarker, SchematicMap } from '@/components/SchematicMap';
+import { Pressable, StyleSheet, View } from 'react-native';
+import { computeLayout, hitTest, LegendMarker, SchematicMap } from '@/components/SchematicMap';
 import { Row, T, useLineName, useStationName } from '@/components/ui';
-import { stationsFile } from '@/domain/data';
-import { colors, minTap, radius, space } from '@/theme';
+import { ZoomPanView } from '@/components/ZoomPanView';
+import { lines, stations, stationsFile, timetable } from '@/domain/data';
+import { buildNetwork } from '@/domain/network';
+import { planJourney } from '@/domain/planner';
+import { scheduledTrainPositions, serviceForDate } from '@/domain/schedule';
+import { useApp } from '@/state/store';
+import { colors, space } from '@/theme';
 
-const SCALES = [0.5, 0.65, 0.8, 1, 1.25, 1.5];
+const network = buildNetwork(stations, lines);
+
+/** Re-renders every `ms` so scheduled positions advance. */
+function useNow(ms: number) {
+  const [now, setNow] = useState(() => new Date());
+  useEffect(() => {
+    const id = setInterval(() => setNow(new Date()), ms);
+    return () => clearInterval(id);
+  }, [ms]);
+  return now;
+}
 
 export default function MapScreen() {
   const { t } = useTranslation();
   const name = useStationName();
   const lineName = useLineName();
-  const { width: winW } = useWindowDimensions();
   const layout = useMemo(computeLayout, []);
-  const [scaleIdx, setScaleIdx] = useState(2);
-  const scale = SCALES[scaleIdx];
-  const hRef = useRef<ScrollViewInstance>(null);
-  const vRef = useRef<ScrollViewInstance>(null);
+  const { from, to } = useApp();
+  const [showTrains, setShowTrains] = useState(true);
+  const [showRoute, setShowRoute] = useState(true);
+  const now = useNow(10_000);
 
-  // Start centred on the crossing point, where the open section begins.
-  const focus = () => {
-    hRef.current?.scrollTo({ x: Math.max(0, layout.cross.x * scale - winW * 0.55), animated: false });
-    vRef.current?.scrollTo({ y: Math.max(0, layout.cross.y * scale - 80), animated: false });
-  };
+  const trains = useMemo(
+    () => (showTrains && timetable.status === 'PUBLISHED' ? scheduledTrainPositions(timetable, serviceForDate(now), now) : []),
+    [showTrains, now],
+  );
+  const route = useMemo(() => {
+    if (!from || !to) return null;
+    const r = planJourney(network, from, to);
+    return r.kind === 'route' ? r : null;
+  }, [from, to]);
+  const highlight = useMemo(() => (showRoute && route ? route.stationIds : []), [showRoute, route]);
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
@@ -36,49 +55,40 @@ export default function MapScreen() {
         </T>
       </View>
 
-      <ScrollView ref={vRef} style={{ flex: 1 }} onLayout={focus}>
-        <ScrollView ref={hRef} horizontal>
-          <SchematicMap
-            scale={scale}
-            name={name}
-            lineName={lineName}
-            onStationPress={(id) => router.push({ pathname: '/station/[id]', params: { id } })}
-          />
-        </ScrollView>
-      </ScrollView>
-
-      <View style={styles.zoom}>
-        <Pressable
-          onPress={() => setScaleIdx((i) => Math.min(SCALES.length - 1, i + 1))}
-          accessibilityRole="button"
-          accessibilityLabel={t('map.zoomIn')}
-          style={styles.zoomBtn}
-        >
-          <Ionicons name="add" size={26} color={colors.text} />
-        </Pressable>
-        <Pressable onPress={() => setScaleIdx((i) => Math.max(0, i - 1))} accessibilityRole="button" accessibilityLabel={t('map.zoomOut')} style={styles.zoomBtn}>
-          <Ionicons name="remove" size={26} color={colors.text} />
-        </Pressable>
+      <View style={styles.toggles}>
+        <Toggle on={showTrains} onPress={() => setShowTrains((v) => !v)} icon="train-outline" label={t('map.trainsToggle', { count: trains.length })} />
+        {route && <Toggle on={showRoute} onPress={() => setShowRoute((v) => !v)} icon="navigate-outline" label={t('map.routeToggle')} />}
       </View>
 
+      <ZoomPanView
+        contentWidth={layout.width}
+        contentHeight={layout.height}
+        initialScale={0.85}
+        focus={{ x: layout.cross.x - 40, y: layout.cross.y + 200 }}
+        labels={{ zoomIn: t('map.zoomIn'), zoomOut: t('map.zoomOut'), reset: t('map.reset') }}
+        onTap={(x, y, scale) => {
+          const id = hitTest(layout, x, y, Math.max(20, 26 / scale));
+          if (id) router.push({ pathname: '/station/[id]', params: { id } });
+        }}
+      >
+        <SchematicMap layout={layout} name={name} lineName={lineName} trains={trains} highlight={highlight} />
+      </ZoomPanView>
+
       <View style={styles.legend}>
-        <Row style={{ flexWrap: 'wrap', columnGap: space.lg, rowGap: 0 }}>
-          <Row>
-            <LegendMarker kind="open" />
-            <T size={13}>{t('map.legendOperational')}</T>
-          </Row>
-          <Row>
-            <LegendMarker kind="closed" />
-            <T size={13}>{t('map.legendNotOperational')}</T>
-          </Row>
-          <Row>
-            <LegendMarker kind="interchange" />
-            <T size={13}>{t('map.legendInterchange')}</T>
-          </Row>
+        <Row style={{ flexWrap: 'wrap', columnGap: space.md, rowGap: 0 }}>
+          <Legend kind="open" label={t('map.legendOperational')} />
+          <Legend kind="closed" label={t('map.legendNotOperational')} />
+          <Legend kind="interchange" label={t('map.legendInterchange')} />
+          {showTrains && <Legend kind="train" label={t('map.legendTrain')} />}
         </Row>
+        {showTrains && (
+          <T size={12} color={colors.warn}>
+            {trains.length ? t('map.trainsNote') : t('map.noTrainsNow')}
+          </T>
+        )}
         <Row style={{ justifyContent: 'space-between' }}>
           <T size={12} color={colors.muted} style={{ flex: 1 }}>
-            {t('common.source')}: Gazette S.O. 3587(E), PIB 2207030 · {t('common.lastVerified')}: {stationsFile.verified_on}
+            {t('common.source')}: Gazette S.O. 3587(E), PIB 2207030, MPMRCL timetable · {t('common.lastVerified')}: {stationsFile.verified_on}
           </T>
           <Pressable onPress={() => router.push('/geo-map')} accessibilityRole="button" style={{ minHeight: 44, justifyContent: 'center', paddingLeft: space.sm }}>
             <T size={14} weight="bold" color={colors.primary}>
@@ -91,23 +101,34 @@ export default function MapScreen() {
   );
 }
 
+function Legend({ kind, label }: { kind: 'open' | 'closed' | 'interchange' | 'train'; label: string }) {
+  return (
+    <Row style={{ gap: 2 }}>
+      <LegendMarker kind={kind} />
+      <T size={12}>{label}</T>
+    </Row>
+  );
+}
+
+function Toggle({ on, onPress, icon, label }: { on: boolean; onPress: () => void; icon: keyof typeof Ionicons.glyphMap; label: string }) {
+  return (
+    <Pressable
+      onPress={onPress}
+      accessibilityRole="switch"
+      accessibilityState={{ checked: on }}
+      style={[styles.toggle, on && { backgroundColor: colors.primary, borderColor: colors.primary }]}
+    >
+      <Ionicons name={icon} size={16} color={on ? colors.primaryText : colors.text} />
+      <T size={13} weight="bold" color={on ? colors.primaryText : colors.text}>
+        {label}
+      </T>
+    </Pressable>
+  );
+}
+
 const styles = StyleSheet.create({
   banner: { flexDirection: 'row', gap: 6, alignItems: 'center', paddingHorizontal: space.lg, paddingVertical: space.sm, backgroundColor: colors.neutralBg },
-  zoom: { position: 'absolute', right: space.lg, top: 56, gap: space.sm },
-  zoomBtn: {
-    width: minTap,
-    height: minTap,
-    borderRadius: radius,
-    backgroundColor: colors.card,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderWidth: 1,
-    borderColor: colors.border,
-    elevation: 2,
-    shadowColor: '#000',
-    shadowOpacity: 0.12,
-    shadowRadius: 4,
-    shadowOffset: { width: 0, height: 1 },
-  },
+  toggles: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.lg, paddingVertical: space.sm, backgroundColor: colors.card, flexWrap: 'wrap' },
+  toggle: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 40, paddingHorizontal: space.md, borderRadius: 999, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.card },
   legend: { backgroundColor: colors.card, paddingHorizontal: space.lg, paddingVertical: space.sm, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.border, gap: 2 },
 });

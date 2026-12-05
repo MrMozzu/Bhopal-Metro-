@@ -1,3 +1,4 @@
+import * as Location from 'expo-location';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
@@ -9,6 +10,7 @@ import { colors, lineColors, space } from '@/theme';
 export default function GeoMap() {
   const { t } = useTranslation();
   const name = useStationName();
+  const [perm] = Location.useForegroundPermissions();
   const mapped = coordinates.features.filter((f) => f.geometry !== null);
   const missing = coordinates.features.length - mapped.length;
 
@@ -25,7 +27,7 @@ export default function GeoMap() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
-      <MapView style={{ flex: 1 }} initialRegion={region} toolbarEnabled={false}>
+      <MapView style={{ flex: 1 }} initialRegion={region} toolbarEnabled={false} showsUserLocation={!!perm?.granted} showsMyLocationButton={!!perm?.granted}>
         {mapped.map((f) => {
           const s = getStation(f.properties.station_id);
           if (!s) return null;

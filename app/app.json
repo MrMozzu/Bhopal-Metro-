@@ -12,7 +12,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0D3B78",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -27,11 +27,18 @@
       "expo-router",
       "expo-status-bar",
       "expo-localization",
-      "expo-font"
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Bhopal Metro uses your location, only when you ask, to find the nearest station and show your trip progress."
+        }
+      ]
     ],
     "scheme": "bhopalmetro",
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "primaryColor": "#0D3B78"
   }
 }

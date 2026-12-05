@@ -1,7 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Tabs } from 'expo-router/js-tabs';
 import { useTranslation } from 'react-i18next';
-import { Pressable, type ColorValue } from 'react-native';
+import { Pressable, View, type ColorValue } from 'react-native';
+import { Logo } from '@/components/Logo';
 import { T } from '@/components/ui';
 import { useApp } from '@/state/store';
 import { colors } from '@/theme';
@@ -46,7 +47,19 @@ export default function TabsLayout() {
         sceneStyle: { backgroundColor: colors.bg },
       }}
     >
-      <Tabs.Screen name="index" options={{ title: t('appName'), tabBarLabel: t('tabs.home'), tabBarIcon: icon('home-outline') }} />
+      <Tabs.Screen
+        name="index"
+        options={{
+          title: t('appName'),
+          tabBarLabel: t('tabs.home'),
+          tabBarIcon: icon('home-outline'),
+          headerLeft: () => (
+            <View style={{ marginLeft: 16 }}>
+              <Logo size={32} />
+            </View>
+          ),
+        }}
+      />
       <Tabs.Screen name="map" options={{ title: t('tabs.map'), tabBarIcon: icon('git-network-outline') }} />
       <Tabs.Screen name="stations" options={{ title: t('tabs.stations'), tabBarIcon: icon('list-outline') }} />
       <Tabs.Screen name="plan" options={{ title: t('plan.title'), tabBarLabel: t('tabs.plan'), tabBarIcon: icon('navigate-outline') }} />

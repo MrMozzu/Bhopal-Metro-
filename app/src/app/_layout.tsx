@@ -4,6 +4,7 @@ import { Stack } from 'expo-router/stack';
 import { StatusBar } from 'expo-status-bar';
 import { useTranslation } from 'react-i18next';
 import { View } from 'react-native';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { T } from '@/components/ui';
 import { useApp } from '@/state/store';
@@ -19,6 +20,7 @@ export default function RootLayout() {
   if (!loaded && !error) return <View style={{ flex: 1, backgroundColor: colors.bg }} />;
 
   return (
+    <GestureHandlerRootView style={{ flex: 1 }}>
     <SafeAreaProvider>
       <StatusBar style="dark" />
       <Stack
@@ -41,7 +43,12 @@ export default function RootLayout() {
         <Stack.Screen name="notices" options={{ title: t('notices.title') }} />
         <Stack.Screen name="geo-map" options={{ title: t('geo.title') }} />
         <Stack.Screen name="about" options={{ title: t('about.title') }} />
+        <Stack.Screen name="book" options={{ title: t('book.title') }} />
+        <Stack.Screen name="checkout" options={{ title: 'Razorpay (TEST)', gestureEnabled: false }} />
+        <Stack.Screen name="tickets" options={{ title: t('tickets.title') }} />
+        <Stack.Screen name="ticket/[id]" options={{ title: t('tickets.title') }} />
       </Stack>
     </SafeAreaProvider>
+    </GestureHandlerRootView>
   );
 }
